@@ -222,44 +222,6 @@
             ]
         },
         {
-            "id": "kagurabachi",
-            "judul": "Kagurabachi",
-            "cover": "kagurabachi.webp",
-            "sinopsis": "Chihiro Rokuhira, putra seorang pandai pedang legendaris, mewarisi katana sihir Enten setelah ayahnya dibunuh. Dengan pedang itu, ia memburu para penyihir Hishaku yang bertanggung jawab atas kematian ayahnya.",
-            "genre": [
-                "Action",
-                "Fantasy",
-                "Supernatural"
-            ],
-            "status": "Ongoing",
-            "rating": 4.8,
-            "views": 0,
-            "tampilChapter": true,
-            "chapters": [
-                {
-                    "nomor": 140,
-                    "judul": "",
-                    "tanggal": "2026-11-23T05:20",
-                    "pages": [
-                        "kagurabachi-140-01.jpeg",
-                        "kagurabachi-140-02.jpeg",
-                        "kagurabachi-140-03.jpeg",
-                        "kagurabachi-140-04.jpeg",
-                        "kagurabachi-140-05.jpeg",
-                        "kagurabachi-140-06.jpeg",
-                        "kagurabachi-140-07.jpeg",
-                        "kagurabachi-140-08.jpeg",
-                        "kagurabachi-140-09.jpeg",
-                        "kagurabachi-140-10.jpeg",
-                        "kagurabachi-140-11.jpeg",
-                        "kagurabachi-140-12.jpg",
-                        "kagurabachi-140-13.jpeg",
-                        "kagurabachi-140-14.jpg"
-                    ]
-                }
-            ]
-        },
-        {
             "id": "bungou-stray-dogs",
             "judul": "Bungou Stray Dogs",
             "cover": "bungou.jpg",
@@ -2087,6 +2049,66 @@
                     "vip": true,
                     "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-157-158-indo-UvC8q",
                     "pages": []
+                }
+            ]
+        },
+        {
+            "id": "kagurabachi",
+            "judul": "Kagurabachi",
+            "cover": "kagurabachi.webp",
+            "sinopsis": "Chihiro Rokuhira, putra seorang pandai pedang legendaris, mewarisi katana sihir Enten setelah ayahnya dibunuh. Dengan pedang itu, ia memburu para penyihir Hishaku yang bertanggung jawab atas kematian ayahnya.",
+            "genre": [
+                "Action",
+                "Fantasy",
+                "Supernatural"
+            ],
+            "status": "Ongoing",
+            "rating": 4.8,
+            "views": 0,
+            "tampilChapter": true,
+            "chapters": [
+                {
+                    "nomor": 141,
+                    "judul": "",
+                    "tanggal": "2026-11-30T04:50",
+                    "pages": [
+                        "kagurabachi-141-01.jpg",
+                        "kagurabachi-141-02.jpg",
+                        "kagurabachi-141-03.jpg",
+                        "kagurabachi-141-04.jpg",
+                        "kagurabachi-141-05.jpg",
+                        "kagurabachi-141-06.jpg",
+                        "kagurabachi-141-07.jpg",
+                        "kagurabachi-141-08.jpg",
+                        "kagurabachi-141-09.jpg",
+                        "kagurabachi-141-10.jpg",
+                        "kagurabachi-141-11.jpg",
+                        "kagurabachi-141-12.jpg",
+                        "kagurabachi-141-13.jpg",
+                        "kagurabachi-141-14.jpg",
+                        "kagurabachi-141-15.jpg"
+                    ]
+                },
+                {
+                    "nomor": 140,
+                    "judul": "",
+                    "tanggal": "2026-11-23T05:20",
+                    "pages": [
+                        "kagurabachi-140-01.jpeg",
+                        "kagurabachi-140-02.jpeg",
+                        "kagurabachi-140-03.jpeg",
+                        "kagurabachi-140-04.jpeg",
+                        "kagurabachi-140-05.jpeg",
+                        "kagurabachi-140-06.jpeg",
+                        "kagurabachi-140-07.jpeg",
+                        "kagurabachi-140-08.jpeg",
+                        "kagurabachi-140-09.jpeg",
+                        "kagurabachi-140-10.jpeg",
+                        "kagurabachi-140-11.jpeg",
+                        "kagurabachi-140-12.jpg",
+                        "kagurabachi-140-13.jpeg",
+                        "kagurabachi-140-14.jpg"
+                    ]
                 }
             ]
         }
