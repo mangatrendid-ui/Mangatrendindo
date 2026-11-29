@@ -1955,6 +1955,60 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "mieruko-chan",
+            "judul": "Mieruko-chan",
+            "cover": "mieruko-chan.jpg",
+            "sinopsis": "Suatu hari, Miko tiba-tiba bisa melihat monster-monster mengerikan di sekitarnya, padahal tidak ada orang lain yang bisa melihatnya. Alih-alih lari atau melawan, ia mengerahkan seluruh keberaniannya dan mengabaikan mereka.",
+            "genre": [
+                "Horror",
+                "Supernatural",
+                "Comedy"
+            ],
+            "status": "Ongoing",
+            "rating": 4.6,
+            "views": 0,
+            "tampilChapter": true,
+            "chapters": [
+                {
+                    "nomor": 74,
+                    "judul": "BAB 74: RENCANA MENYINGKIRKAN 'PAK TUA' PUN DIMULAI",
+                    "tanggal": "2026-11-29T17:47",
+                    "pages": [
+                        "mieruko-chan-74-00.webp",
+                        "mieruko-chan-74-01.webp",
+                        "mieruko-chan-74-02.webp",
+                        "mieruko-chan-74-03.webp",
+                        "mieruko-chan-74-04.webp",
+                        "mieruko-chan-74-05.webp",
+                        "mieruko-chan-74-06.webp",
+                        "mieruko-chan-74-07.webp",
+                        "mieruko-chan-74-08.webp",
+                        "mieruko-chan-74-09.webp",
+                        "mieruko-chan-74-10.webp",
+                        "mieruko-chan-74-11.webp",
+                        "mieruko-chan-74-12.webp",
+                        "mieruko-chan-74-13.webp",
+                        "mieruko-chan-74-14.webp",
+                        "mieruko-chan-74-15.webp",
+                        "mieruko-chan-74-16.webp",
+                        "mieruko-chan-74-17.webp",
+                        "mieruko-chan-74-18.webp",
+                        "mieruko-chan-74-19.webp",
+                        "mieruko-chan-74-20.webp",
+                        "mieruko-chan-74-21.webp",
+                        "mieruko-chan-74-22.webp",
+                        "mieruko-chan-74-23.webp",
+                        "mieruko-chan-74-24.webp",
+                        "mieruko-chan-74-25.webp",
+                        "mieruko-chan-74-26.webp",
+                        "mieruko-chan-74-27.webp",
+                        "mieruko-chan-74-28.webp",
+                        "mieruko-chan-74-29.webp"
+                    ]
+                }
+            ]
         }
     ],
     "site": {
