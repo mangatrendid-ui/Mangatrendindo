@@ -2009,6 +2009,86 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "world-trigger",
+            "judul": "World Trigger",
+            "cover": "world-trigger.jpg",
+            "sinopsis": "Sebuah gerbang ke dimensi lain tiba-tiba terbuka, dan dari dalamnya muncul makhluk raksasa yang mengancam seluruh umat manusia. Satu-satunya pertahanan Bumi adalah Border, kelompok pejuang misterius yang melawan para Neighbors.",
+            "genre": [
+                "Sci-Fi",
+                "Action",
+                "Comedy"
+            ],
+            "status": "Ongoing",
+            "rating": 4.6,
+            "views": 0,
+            "chapters": [
+                {
+                    "nomor": 264,
+                    "judul": "BAB 264: TES MISI JAUH, FASE 2: BAGIAN 7",
+                    "tanggal": "2026-11-29T18:11",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/world-trigger-chapter-263-264-indo-3xfbg",
+                    "pages": []
+                },
+                {
+                    "nomor": 263,
+                    "judul": "BAB 263: TES MISI JAUH, FASE 2: BAGIAN 6",
+                    "tanggal": "2026-11-29T18:11",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/world-trigger-chapter-263-264-indo-3xfbg",
+                    "pages": []
+                }
+            ]
+        },
+        {
+            "id": "owari-no-seraph",
+            "judul": "Owari no Seraph",
+            "cover": "owari-no-seraph.jpg",
+            "sinopsis": "Suatu hari, virus misterius muncul dan membunuh semua manusia di atas usia 13 tahun. Di saat yang sama, para vampir muncul dari kegelapan dan memperbudak umat manusia yang tersisa.",
+            "genre": [
+                "Action",
+                "Demons",
+                "Supernatural"
+            ],
+            "status": "Ongoing",
+            "rating": 4.6,
+            "views": 0,
+            "chapters": [
+                {
+                    "nomor": 160,
+                    "judul": "BAB 160: SERAPH AKHIR",
+                    "tanggal": "2026-11-29T18:11",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-159-160-indo-7UxAj",
+                    "pages": []
+                },
+                {
+                    "nomor": 159,
+                    "judul": "BAB 159: GADIS YANG JATUH CINTA",
+                    "tanggal": "2026-11-29T18:11",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-159-160-indo-7UxAj",
+                    "pages": []
+                },
+                {
+                    "nomor": 158,
+                    "judul": "BAB 158: RANTAI MAKNA",
+                    "tanggal": "2026-11-29T18:11",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-157-158-indo-UvC8q",
+                    "pages": []
+                },
+                {
+                    "nomor": 157,
+                    "judul": "BAB 157: KELUARGA DAN TEMAN",
+                    "tanggal": "2026-11-29T18:11",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-157-158-indo-UvC8q",
+                    "pages": []
+                }
+            ]
         }
     ],
     "site": {
