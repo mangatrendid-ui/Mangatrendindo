@@ -1800,38 +1800,6 @@
             ]
         },
         {
-            "id": "world-trigger",
-            "judul": "World Trigger",
-            "cover": "world-trigger.jpg",
-            "sinopsis": "Sebuah gerbang ke dimensi lain tiba-tiba terbuka, dan dari dalamnya muncul makhluk raksasa yang mengancam seluruh umat manusia. Satu-satunya pertahanan Bumi adalah Border, kelompok pejuang misterius yang melawan para Neighbors.",
-            "genre": [
-                "Sci-Fi",
-                "Action",
-                "Comedy"
-            ],
-            "status": "Ongoing",
-            "rating": 4.6,
-            "views": 0,
-            "chapters": [
-                {
-                    "nomor": 264,
-                    "judul": "BAB 264: TES MISI JAUH, FASE 2: BAGIAN 7",
-                    "tanggal": "2026-11-29T18:11",
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/world-trigger-chapter-263-264-indo-3xfbg",
-                    "pages": []
-                },
-                {
-                    "nomor": 263,
-                    "judul": "BAB 263: TES MISI JAUH, FASE 2: BAGIAN 6",
-                    "tanggal": "2026-11-29T18:11",
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/world-trigger-chapter-263-264-indo-3xfbg",
-                    "pages": []
-                }
-            ]
-        },
-        {
             "id": "owari-no-seraph",
             "judul": "Owari no Seraph",
             "cover": "owari-no-seraph.jpg",
@@ -2174,6 +2142,75 @@
                     "dari": 28,
                     "sampai": 35,
                     "download": "https://besargaji.com/Hdjxhw"
+                }
+            ]
+        },
+        {
+            "id": "world-trigger",
+            "judul": "World Trigger",
+            "cover": "world-trigger.jpg",
+            "sinopsis": "Sebuah gerbang ke dimensi lain tiba-tiba terbuka, dan dari dalamnya muncul makhluk raksasa yang mengancam seluruh umat manusia. Satu-satunya pertahanan Bumi adalah Border, kelompok pejuang misterius yang melawan para Neighbors.",
+            "genre": [
+                "Sci-Fi",
+                "Action",
+                "Comedy"
+            ],
+            "status": "Ongoing",
+            "rating": 4.6,
+            "views": 0,
+            "chapters": [
+                {
+                    "nomor": 264,
+                    "judul": "BAB 264: TES MISI JAUH, FASE 2: BAGIAN 7",
+                    "tanggal": "2026-11-29T18:11",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/world-trigger-chapter-263-264-indo-3xfbg",
+                    "pages": []
+                },
+                {
+                    "nomor": 263,
+                    "judul": "BAB 263: TES MISI JAUH, FASE 2: BAGIAN 6",
+                    "tanggal": "2026-11-30T17:30",
+                    "pages": [
+                        "world-trigger-263-00.jpg",
+                        "world-trigger-263-01.jpg",
+                        "world-trigger-263-02.jpg",
+                        "world-trigger-263-03.jpg",
+                        "world-trigger-263-04.jpg",
+                        "world-trigger-263-05.jpg",
+                        "world-trigger-263-06.jpg",
+                        "world-trigger-263-07.jpg",
+                        "world-trigger-263-08.jpg",
+                        "world-trigger-263-09.jpg",
+                        "world-trigger-263-10.jpg",
+                        "world-trigger-263-11.jpg",
+                        "world-trigger-263-12.jpg",
+                        "world-trigger-263-13.jpg",
+                        "world-trigger-263-14.jpg",
+                        "world-trigger-263-15.jpg",
+                        "world-trigger-263-16.jpg",
+                        "world-trigger-263-17.jpg",
+                        "world-trigger-263-18.jpg",
+                        "world-trigger-263-19.jpg",
+                        "world-trigger-263-20.jpg",
+                        "world-trigger-263-21.jpg",
+                        "world-trigger-263-22.jpg",
+                        "world-trigger-263-23.jpg",
+                        "world-trigger-263-24.jpg",
+                        "world-trigger-263-25.jpg",
+                        "world-trigger-263-26.jpg",
+                        "world-trigger-263-27.jpg",
+                        "world-trigger-263-28.jpg",
+                        "world-trigger-263-29.jpg",
+                        "world-trigger-263-30.jpg",
+                        "world-trigger-263-31.jpg",
+                        "world-trigger-263-32.jpg",
+                        "world-trigger-263-33.jpg",
+                        "world-trigger-263-34.jpg",
+                        "world-trigger-263-35.jpg",
+                        "world-trigger-263-36.jpg",
+                        "world-trigger-263-37.jpg"
+                    ]
                 }
             ]
         }
