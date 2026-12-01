@@ -355,84 +355,6 @@
             ]
         },
         {
-            "id": "undead-unluck",
-            "judul": "Undead Unluck",
-            "cover": "undead-unluck.jpg",
-            "sinopsis": "Fuuko Izumo, gadis pembawa sial, bertemu Andy, pria yang tidak bisa mati. Bersama Union, mereka melawan makhluk penolak dan takdir dunia.",
-            "genre": [
-                "Action",
-                "Comedy",
-                "Supernatural"
-            ],
-            "status": "Completed",
-            "rating": 3.9,
-            "views": 0,
-            "chapters": [
-                {
-                    "nomor": 91,
-                    "judul": "",
-                    "tanggal": "2026-11-24T13:00",
-                    "pages": [],
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-899091-bahasa-indonesia-tQGeh"
-                },
-                {
-                    "nomor": 90,
-                    "judul": "",
-                    "tanggal": "2026-11-24T13:00",
-                    "pages": [],
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-899091-bahasa-indonesia-tQGeh"
-                },
-                {
-                    "nomor": 89,
-                    "judul": "",
-                    "tanggal": "2026-11-24T13:00",
-                    "pages": [],
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-899091-bahasa-indonesia-tQGeh"
-                },
-                {
-                    "nomor": 88,
-                    "judul": "",
-                    "tanggal": "2026-11-24T13:00",
-                    "pages": [],
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-87-88-bahasa-indonesia-IRfNv"
-                },
-                {
-                    "nomor": 87,
-                    "judul": "",
-                    "tanggal": "2026-11-24T12:59",
-                    "pages": [
-                        "undead-unluck-87-00.jpg",
-                        "undead-unluck-87-01.jpg",
-                        "undead-unluck-87-02.jpg",
-                        "undead-unluck-87-03.jpg",
-                        "undead-unluck-87-04.jpg",
-                        "undead-unluck-87-05.jpg",
-                        "undead-unluck-87-06.jpg",
-                        "undead-unluck-87-07.jpg",
-                        "undead-unluck-87-08.jpg",
-                        "undead-unluck-87-09.jpg",
-                        "undead-unluck-87-10.jpg",
-                        "undead-unluck-87-11.jpg",
-                        "undead-unluck-87-12.jpg",
-                        "undead-unluck-87-13.jpg",
-                        "undead-unluck-87-14.jpg",
-                        "undead-unluck-87-15.jpg",
-                        "undead-unluck-87-16.jpg",
-                        "undead-unluck-87-17.jpg",
-                        "undead-unluck-87-18.jpg",
-                        "undead-unluck-87-19.jpg",
-                        "undead-unluck-87-20.jpg",
-                        "undead-unluck-87-21.jpg",
-                        "flyer-vip-undead-unluck-ch87.jpg"
-                    ]
-                }
-            ]
-        },
-        {
             "id": "be-blues-ao-ni-nare",
             "judul": "Be Blues! ~Ao ni Nare",
             "cover": "beblues.jpg",
@@ -1515,54 +1437,6 @@
             ]
         },
         {
-            "id": "owari-no-seraph",
-            "judul": "Owari no Seraph",
-            "cover": "owari-no-seraph.jpg",
-            "sinopsis": "Suatu hari, virus misterius muncul dan membunuh semua manusia di atas usia 13 tahun. Di saat yang sama, para vampir muncul dari kegelapan dan memperbudak umat manusia yang tersisa.",
-            "genre": [
-                "Action",
-                "Demons",
-                "Supernatural"
-            ],
-            "status": "Ongoing",
-            "rating": 4.6,
-            "views": 0,
-            "chapters": [
-                {
-                    "nomor": 160,
-                    "judul": "BAB 160: SERAPH AKHIR",
-                    "tanggal": "2026-11-29T18:11",
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-159-160-indo-7UxAj",
-                    "pages": []
-                },
-                {
-                    "nomor": 159,
-                    "judul": "BAB 159: GADIS YANG JATUH CINTA",
-                    "tanggal": "2026-11-29T18:11",
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-159-160-indo-7UxAj",
-                    "pages": []
-                },
-                {
-                    "nomor": 158,
-                    "judul": "BAB 158: RANTAI MAKNA",
-                    "tanggal": "2026-11-29T18:11",
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-157-158-indo-UvC8q",
-                    "pages": []
-                },
-                {
-                    "nomor": 157,
-                    "judul": "BAB 157: KELUARGA DAN TEMAN",
-                    "tanggal": "2026-11-29T18:11",
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-157-158-indo-UvC8q",
-                    "pages": []
-                }
-            ]
-        },
-        {
             "id": "kagurabachi",
             "judul": "Kagurabachi",
             "cover": "kagurabachi.webp",
@@ -2348,6 +2222,212 @@
                         "mokushirokunoyonkishi-262-20.jpg",
                         "mokushirokunoyonkishi-262-21.jpg",
                         "mokushirokunoyonkishi-262-22.jpg"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "owari-no-seraph",
+            "judul": "Owari no Seraph",
+            "cover": "owari-no-seraph.jpg",
+            "sinopsis": "Suatu hari, virus misterius muncul dan membunuh semua manusia di atas usia 13 tahun. Di saat yang sama, para vampir muncul dari kegelapan dan memperbudak umat manusia yang tersisa.",
+            "genre": [
+                "Action",
+                "Demons",
+                "Supernatural"
+            ],
+            "status": "Ongoing",
+            "rating": 4.6,
+            "views": 0,
+            "chapters": [
+                {
+                    "nomor": 160,
+                    "judul": "BAB 160: SERAPH AKHIR",
+                    "tanggal": "2026-11-29T18:11",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-159-160-indo-7UxAj",
+                    "pages": []
+                },
+                {
+                    "nomor": 159,
+                    "judul": "BAB 159: GADIS YANG JATUH CINTA",
+                    "tanggal": "2026-11-29T18:11",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-159-160-indo-7UxAj",
+                    "pages": []
+                },
+                {
+                    "nomor": 158,
+                    "judul": "BAB 158: RANTAI MAKNA",
+                    "tanggal": "2026-11-29T18:11",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/owari-no-seraph-chapter-157-158-indo-UvC8q",
+                    "pages": []
+                },
+                {
+                    "nomor": 157,
+                    "judul": "BAB 157: KELUARGA DAN TEMAN",
+                    "tanggal": "2026-12-01T17:28",
+                    "pages": [
+                        "owari-no-seraph-157-00.jpg",
+                        "owari-no-seraph-157-01.webp",
+                        "owari-no-seraph-157-02.webp",
+                        "owari-no-seraph-157-03.webp",
+                        "owari-no-seraph-157-04.webp",
+                        "owari-no-seraph-157-05.webp",
+                        "owari-no-seraph-157-06.webp",
+                        "owari-no-seraph-157-07.webp",
+                        "owari-no-seraph-157-08.webp",
+                        "owari-no-seraph-157-09.webp",
+                        "owari-no-seraph-157-10.webp",
+                        "owari-no-seraph-157-11.webp",
+                        "owari-no-seraph-157-12.webp",
+                        "owari-no-seraph-157-13.webp",
+                        "owari-no-seraph-157-14.webp",
+                        "owari-no-seraph-157-15.webp",
+                        "owari-no-seraph-157-16.webp",
+                        "owari-no-seraph-157-17.webp",
+                        "owari-no-seraph-157-18.webp",
+                        "owari-no-seraph-157-19.webp",
+                        "owari-no-seraph-157-20.webp",
+                        "owari-no-seraph-157-21.webp",
+                        "owari-no-seraph-157-22.webp",
+                        "owari-no-seraph-157-23.webp",
+                        "owari-no-seraph-157-24.webp",
+                        "owari-no-seraph-157-25.webp",
+                        "owari-no-seraph-157-26.webp",
+                        "owari-no-seraph-157-27.webp",
+                        "owari-no-seraph-157-28.webp",
+                        "owari-no-seraph-157-29.webp",
+                        "owari-no-seraph-157-30.webp",
+                        "owari-no-seraph-157-31.webp",
+                        "owari-no-seraph-157-32.webp",
+                        "owari-no-seraph-157-33.webp",
+                        "owari-no-seraph-157-34.webp",
+                        "owari-no-seraph-157-35.webp",
+                        "owari-no-seraph-157-36.webp",
+                        "owari-no-seraph-157-37.webp",
+                        "owari-no-seraph-157-38.webp",
+                        "owari-no-seraph-157-39.webp",
+                        "owari-no-seraph-157-40.webp",
+                        "owari-no-seraph-157-41.webp",
+                        "owari-no-seraph-157-42.webp",
+                        "owari-no-seraph-157-43.webp",
+                        "owari-no-seraph-157-44.webp",
+                        "owari-no-seraph-157-45.webp",
+                        "owari-no-seraph-157-46.webp",
+                        "owari-no-seraph-157-47.webp",
+                        "owari-no-seraph-157-48.webp",
+                        "owari-no-seraph-157-49.webp",
+                        "owari-no-seraph-157-50.webp",
+                        "owari-no-seraph-157-51.webp",
+                        "owari-no-seraph-157-52.webp",
+                        "owari-no-seraph-157-53.webp",
+                        "owari-no-seraph-157-54.jpg",
+                        "owari-no-seraph-157-55.jpg"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "undead-unluck",
+            "judul": "Undead Unluck",
+            "cover": "undead-unluck.jpg",
+            "sinopsis": "Fuuko Izumo, gadis pembawa sial, bertemu Andy, pria yang tidak bisa mati. Bersama Union, mereka melawan makhluk penolak dan takdir dunia.",
+            "genre": [
+                "Action",
+                "Comedy",
+                "Supernatural"
+            ],
+            "status": "Completed",
+            "rating": 3.9,
+            "views": 0,
+            "chapters": [
+                {
+                    "nomor": 91,
+                    "judul": "",
+                    "tanggal": "2026-11-24T13:00",
+                    "pages": [],
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-899091-bahasa-indonesia-tQGeh"
+                },
+                {
+                    "nomor": 90,
+                    "judul": "",
+                    "tanggal": "2026-11-24T13:00",
+                    "pages": [],
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-899091-bahasa-indonesia-tQGeh"
+                },
+                {
+                    "nomor": 89,
+                    "judul": "",
+                    "tanggal": "2026-11-24T13:00",
+                    "pages": [],
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-899091-bahasa-indonesia-tQGeh"
+                },
+                {
+                    "nomor": 88,
+                    "judul": "",
+                    "tanggal": "2026-12-01T17:28",
+                    "pages": [
+                        "undead-unluck-88-00.jpg",
+                        "undead-unluck-88-01.webp",
+                        "undead-unluck-88-02.webp",
+                        "undead-unluck-88-03.webp",
+                        "undead-unluck-88-04.webp",
+                        "undead-unluck-88-05.webp",
+                        "undead-unluck-88-06.webp",
+                        "undead-unluck-88-07.webp",
+                        "undead-unluck-88-08.webp",
+                        "undead-unluck-88-09.webp",
+                        "undead-unluck-88-10.webp",
+                        "undead-unluck-88-11.webp",
+                        "undead-unluck-88-12.webp",
+                        "undead-unluck-88-13.webp",
+                        "undead-unluck-88-14.webp",
+                        "undead-unluck-88-15.webp",
+                        "undead-unluck-88-16.webp",
+                        "undead-unluck-88-17.webp",
+                        "undead-unluck-88-18.webp",
+                        "undead-unluck-88-19.webp",
+                        "undead-unluck-88-20.webp",
+                        "undead-unluck-88-21.webp",
+                        "undead-unluck-88-22.webp",
+                        "undead-unluck-88-23.jpg",
+                        "undead-unluck-88-24.jpg",
+                        "undead-unluck-88-25.jpg"
+                    ]
+                },
+                {
+                    "nomor": 87,
+                    "judul": "",
+                    "tanggal": "2026-11-24T12:59",
+                    "pages": [
+                        "undead-unluck-87-00.jpg",
+                        "undead-unluck-87-01.jpg",
+                        "undead-unluck-87-02.jpg",
+                        "undead-unluck-87-03.jpg",
+                        "undead-unluck-87-04.jpg",
+                        "undead-unluck-87-05.jpg",
+                        "undead-unluck-87-06.jpg",
+                        "undead-unluck-87-07.jpg",
+                        "undead-unluck-87-08.jpg",
+                        "undead-unluck-87-09.jpg",
+                        "undead-unluck-87-10.jpg",
+                        "undead-unluck-87-11.jpg",
+                        "undead-unluck-87-12.jpg",
+                        "undead-unluck-87-13.jpg",
+                        "undead-unluck-87-14.jpg",
+                        "undead-unluck-87-15.jpg",
+                        "undead-unluck-87-16.jpg",
+                        "undead-unluck-87-17.jpg",
+                        "undead-unluck-87-18.jpg",
+                        "undead-unluck-87-19.jpg",
+                        "undead-unluck-87-20.jpg",
+                        "undead-unluck-87-21.jpg",
+                        "flyer-vip-undead-unluck-ch87.jpg"
                     ]
                 }
             ]
