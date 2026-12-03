@@ -2635,6 +2635,49 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "one-punch-man",
+            "judul": "One Punch-Man",
+            "cover": "one-punch-man-cover.jpg",
+            "sinopsis": "Setelah tiga tahun latihan keras, Saitama yang biasa-biasa saja mendapatkan kekuatan luar biasa — ia bisa mengalahkan siapa pun hanya dengan satu pukulan. Ia pun menjadi pahlawan demi hobi, namun musuh yang terlalu lemah membuatnya bosan mencari lawan yang sepadan.",
+            "genre": [
+                "Action",
+                "Comedy",
+                "Superhero",
+                "Sci-Fi"
+            ],
+            "status": "Ongoing",
+            "rating": 4.7,
+            "views": 0,
+            "tampilChapter": true,
+            "chapters": [
+                {
+                    "nomor": 243,
+                    "judul": "JANGKAUAN PERTAHANAN",
+                    "tanggal": "2026-12-03T11:49",
+                    "pages": [
+                        "one-punch-man-243-00.jpg",
+                        "one-punch-man-243-01.jpg",
+                        "one-punch-man-243-02.jpg",
+                        "one-punch-man-243-03.jpg",
+                        "one-punch-man-243-04.jpg",
+                        "one-punch-man-243-05.jpg",
+                        "one-punch-man-243-06.jpg",
+                        "one-punch-man-243-07.jpg",
+                        "one-punch-man-243-08.jpg",
+                        "one-punch-man-243-09.jpg",
+                        "one-punch-man-243-10.jpg",
+                        "one-punch-man-243-11.jpg",
+                        "one-punch-man-243-12.jpg",
+                        "one-punch-man-243-13.jpg",
+                        "one-punch-man-243-14.jpg",
+                        "one-punch-man-243-15.jpg",
+                        "one-punch-man-243-16.jpg",
+                        "one-punch-man-243-17.jpg"
+                    ]
+                }
+            ]
         }
     ],
     "site": {
