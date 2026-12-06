@@ -1368,109 +1368,6 @@
             ]
         },
         {
-            "id": "undead-unluck",
-            "judul": "Undead Unluck",
-            "cover": "undead-unluck.jpg",
-            "sinopsis": "Fuuko Izumo, gadis pembawa sial, bertemu Andy, pria yang tidak bisa mati. Bersama Union, mereka melawan makhluk penolak dan takdir dunia.",
-            "genre": [
-                "Action",
-                "Comedy",
-                "Supernatural"
-            ],
-            "status": "Completed",
-            "rating": 3.9,
-            "views": 0,
-            "chapters": [
-                {
-                    "nomor": 91,
-                    "judul": "",
-                    "tanggal": "2026-11-24T13:00",
-                    "pages": [],
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-899091-bahasa-indonesia-tQGeh"
-                },
-                {
-                    "nomor": 90,
-                    "judul": "",
-                    "tanggal": "2026-11-24T13:00",
-                    "pages": [],
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-899091-bahasa-indonesia-tQGeh"
-                },
-                {
-                    "nomor": 89,
-                    "judul": "",
-                    "tanggal": "2026-11-24T13:00",
-                    "pages": [],
-                    "vip": true,
-                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-899091-bahasa-indonesia-tQGeh"
-                },
-                {
-                    "nomor": 88,
-                    "judul": "",
-                    "tanggal": "2026-12-01T17:28",
-                    "pages": [
-                        "undead-unluck-88-00.jpg",
-                        "undead-unluck-88-01.webp",
-                        "undead-unluck-88-02.webp",
-                        "undead-unluck-88-03.webp",
-                        "undead-unluck-88-04.webp",
-                        "undead-unluck-88-05.webp",
-                        "undead-unluck-88-06.webp",
-                        "undead-unluck-88-07.webp",
-                        "undead-unluck-88-08.webp",
-                        "undead-unluck-88-09.webp",
-                        "undead-unluck-88-10.webp",
-                        "undead-unluck-88-11.webp",
-                        "undead-unluck-88-12.webp",
-                        "undead-unluck-88-13.webp",
-                        "undead-unluck-88-14.webp",
-                        "undead-unluck-88-15.webp",
-                        "undead-unluck-88-16.webp",
-                        "undead-unluck-88-17.webp",
-                        "undead-unluck-88-18.webp",
-                        "undead-unluck-88-19.webp",
-                        "undead-unluck-88-20.webp",
-                        "undead-unluck-88-21.webp",
-                        "undead-unluck-88-22.webp",
-                        "undead-unluck-88-23.jpg",
-                        "undead-unluck-88-24.jpg",
-                        "undead-unluck-88-25.jpg",
-                        "flyer-vip-undead-unluck-ch88.jpg"
-                    ]
-                },
-                {
-                    "nomor": 87,
-                    "judul": "",
-                    "tanggal": "2026-11-24T12:59",
-                    "pages": [
-                        "undead-unluck-87-00.jpg",
-                        "undead-unluck-87-01.jpg",
-                        "undead-unluck-87-02.jpg",
-                        "undead-unluck-87-03.jpg",
-                        "undead-unluck-87-04.jpg",
-                        "undead-unluck-87-05.jpg",
-                        "undead-unluck-87-06.jpg",
-                        "undead-unluck-87-07.jpg",
-                        "undead-unluck-87-08.jpg",
-                        "undead-unluck-87-09.jpg",
-                        "undead-unluck-87-10.jpg",
-                        "undead-unluck-87-11.jpg",
-                        "undead-unluck-87-12.jpg",
-                        "undead-unluck-87-13.jpg",
-                        "undead-unluck-87-14.jpg",
-                        "undead-unluck-87-15.jpg",
-                        "undead-unluck-87-16.jpg",
-                        "undead-unluck-87-17.jpg",
-                        "undead-unluck-87-18.jpg",
-                        "undead-unluck-87-19.jpg",
-                        "undead-unluck-87-20.jpg",
-                        "undead-unluck-87-21.jpg"
-                    ]
-                }
-            ]
-        },
-        {
             "id": "blue-lock",
             "judul": "Blue Lock",
             "cover": "blue-lock.jpeg",
@@ -2933,6 +2830,196 @@
                         "Tougenanki-247-21.jpg",
                         "Tougenanki-247-22.jpg",
                         "Tougenanki-247-23.jpg"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "undead-unluck",
+            "judul": "Undead Unluck",
+            "cover": "undead-unluck.jpg",
+            "sinopsis": "Fuuko Izumo, gadis pembawa sial, bertemu Andy, pria yang tidak bisa mati. Bersama Union, mereka melawan makhluk penolak dan takdir dunia.",
+            "genre": [
+                "Action",
+                "Comedy",
+                "Supernatural"
+            ],
+            "status": "Completed",
+            "rating": 3.9,
+            "views": 0,
+            "chapters": [
+                {
+                    "nomor": 91,
+                    "judul": "",
+                    "tanggal": "2026-11-24T13:00",
+                    "pages": [],
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-899091-bahasa-indonesia-tQGeh"
+                },
+                {
+                    "nomor": 90,
+                    "judul": "",
+                    "tanggal": "2026-11-24T13:00",
+                    "pages": [],
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/undead-unluck-chapter-899091-bahasa-indonesia-tQGeh"
+                },
+                {
+                    "nomor": 89,
+                    "judul": "",
+                    "tanggal": "2026-12-06T16:50",
+                    "pages": [
+                        "undead-unluck-89-00.jpg",
+                        "undead-unluck-89-01.jpg",
+                        "undead-unluck-89-02.jpg",
+                        "undead-unluck-89-03.jpg",
+                        "undead-unluck-89-04.jpg",
+                        "undead-unluck-89-05.jpg",
+                        "undead-unluck-89-06.jpg",
+                        "undead-unluck-89-07.jpg",
+                        "undead-unluck-89-08.jpg",
+                        "undead-unluck-89-09.jpg",
+                        "undead-unluck-89-10.jpg",
+                        "undead-unluck-89-11.jpg",
+                        "undead-unluck-89-12.jpg",
+                        "undead-unluck-89-13.jpg",
+                        "undead-unluck-89-14.jpg",
+                        "undead-unluck-89-15.jpg",
+                        "undead-unluck-89-16.jpg",
+                        "undead-unluck-89-17.jpg",
+                        "undead-unluck-89-18.jpg",
+                        "undead-unluck-89-19.jpg",
+                        "undead-unluck-89-20.jpg",
+                        "undead-unluck-89-21.jpg"
+                    ]
+                },
+                {
+                    "nomor": 88,
+                    "judul": "",
+                    "tanggal": "2026-12-01T17:28",
+                    "pages": [
+                        "undead-unluck-88-00.jpg",
+                        "undead-unluck-88-01.webp",
+                        "undead-unluck-88-02.webp",
+                        "undead-unluck-88-03.webp",
+                        "undead-unluck-88-04.webp",
+                        "undead-unluck-88-05.webp",
+                        "undead-unluck-88-06.webp",
+                        "undead-unluck-88-07.webp",
+                        "undead-unluck-88-08.webp",
+                        "undead-unluck-88-09.webp",
+                        "undead-unluck-88-10.webp",
+                        "undead-unluck-88-11.webp",
+                        "undead-unluck-88-12.webp",
+                        "undead-unluck-88-13.webp",
+                        "undead-unluck-88-14.webp",
+                        "undead-unluck-88-15.webp",
+                        "undead-unluck-88-16.webp",
+                        "undead-unluck-88-17.webp",
+                        "undead-unluck-88-18.webp",
+                        "undead-unluck-88-19.webp",
+                        "undead-unluck-88-20.webp",
+                        "undead-unluck-88-21.webp",
+                        "undead-unluck-88-22.webp",
+                        "undead-unluck-88-23.jpg",
+                        "undead-unluck-88-24.jpg",
+                        "undead-unluck-88-25.jpg",
+                        "flyer-vip-undead-unluck-ch88.jpg"
+                    ]
+                },
+                {
+                    "nomor": 87,
+                    "judul": "",
+                    "tanggal": "2026-11-24T12:59",
+                    "pages": [
+                        "undead-unluck-87-00.jpg",
+                        "undead-unluck-87-01.jpg",
+                        "undead-unluck-87-02.jpg",
+                        "undead-unluck-87-03.jpg",
+                        "undead-unluck-87-04.jpg",
+                        "undead-unluck-87-05.jpg",
+                        "undead-unluck-87-06.jpg",
+                        "undead-unluck-87-07.jpg",
+                        "undead-unluck-87-08.jpg",
+                        "undead-unluck-87-09.jpg",
+                        "undead-unluck-87-10.jpg",
+                        "undead-unluck-87-11.jpg",
+                        "undead-unluck-87-12.jpg",
+                        "undead-unluck-87-13.jpg",
+                        "undead-unluck-87-14.jpg",
+                        "undead-unluck-87-15.jpg",
+                        "undead-unluck-87-16.jpg",
+                        "undead-unluck-87-17.jpg",
+                        "undead-unluck-87-18.jpg",
+                        "undead-unluck-87-19.jpg",
+                        "undead-unluck-87-20.jpg",
+                        "undead-unluck-87-21.jpg"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "fairy-tail-re-fantasia",
+            "judul": "Fairy Tail Re:Fantasia",
+            "cover": "fairy-tail-re-fantasia-cover.jpg",
+            "sinopsis": "Mini-seri terbaru karya Hiro Mashima yang melanjutkan kisah guild Fairy Tail. Saat festival panen kembali diadakan dan kontes Miss Fairy Tail digelar lagi, Natsu dan kawan-kawan kembali berkumpul dalam petualangan baru yang penuh tawa dan kehangatan.",
+            "genre": [
+                "Action",
+                "Adventure",
+                "Comedy",
+                "Fantasy"
+            ],
+            "status": "Ongoing",
+            "rating": 4.6,
+            "views": 0,
+            "chapters": [
+                {
+                    "nomor": 2,
+                    "judul": "",
+                    "tanggal": "2026-12-06T16:50",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/fairy-tail-refantasia-chapter-01-02-eigRN",
+                    "pages": []
+                },
+                {
+                    "nomor": 1,
+                    "judul": "",
+                    "tanggal": "2026-12-06T19:00",
+                    "pages": [
+                        "fairy-tail-re-fantasia-1-00.jpg",
+                        "fairy-tail-re-fantasia-1-01.jpg",
+                        "fairy-tail-re-fantasia-1-02.jpg",
+                        "fairy-tail-re-fantasia-1-03.jpg",
+                        "fairy-tail-re-fantasia-1-04.jpg",
+                        "fairy-tail-re-fantasia-1-05.jpg",
+                        "fairy-tail-re-fantasia-1-06.jpg",
+                        "fairy-tail-re-fantasia-1-07.jpg",
+                        "fairy-tail-re-fantasia-1-08.jpg",
+                        "fairy-tail-re-fantasia-1-09.jpg",
+                        "fairy-tail-re-fantasia-1-10.jpg",
+                        "fairy-tail-re-fantasia-1-11.jpg",
+                        "fairy-tail-re-fantasia-1-12.jpg",
+                        "fairy-tail-re-fantasia-1-13.jpg",
+                        "fairy-tail-re-fantasia-1-14.jpg",
+                        "fairy-tail-re-fantasia-1-15.jpg",
+                        "fairy-tail-re-fantasia-1-16.jpg",
+                        "fairy-tail-re-fantasia-1-17.jpg",
+                        "fairy-tail-re-fantasia-1-18.jpg",
+                        "fairy-tail-re-fantasia-1-19.jpg",
+                        "fairy-tail-re-fantasia-1-20.jpg",
+                        "fairy-tail-re-fantasia-1-21.jpg",
+                        "fairy-tail-re-fantasia-1-22.jpg",
+                        "fairy-tail-re-fantasia-1-23.jpg",
+                        "fairy-tail-re-fantasia-1-24.jpg",
+                        "fairy-tail-re-fantasia-1-25.jpg",
+                        "fairy-tail-re-fantasia-1-26.jpg",
+                        "fairy-tail-re-fantasia-1-27.jpg",
+                        "fairy-tail-re-fantasia-1-28.jpg",
+                        "fairy-tail-re-fantasia-1-29.jpg",
+                        "fairy-tail-re-fantasia-1-30.jpg",
+                        "fairy-tail-re-fantasia-1-31.jpg",
+                        "fairy-tail-re-fantasia-1-32.jpg",
+                        "fairy-tail-re-fantasia-1-33.jpg"
                     ]
                 }
             ]
