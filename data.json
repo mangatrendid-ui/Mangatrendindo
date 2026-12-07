@@ -2718,6 +2718,78 @@
             ]
         },
         {
+            "id": "dungeon-yandere",
+            "judul": "DUNGEON NI HISOMU YANDERE",
+            "cover": "dungeon-yandere.jpg",
+            "sinopsis": "Kiska, anak yang diperlakukan buruk oleh penduduk desa, hanya bisa bertahan berkat Namia, teman masa kecilnya yang selalu ada untuknya. Namun pacar yandere-nya mengintai di dalam dungeon — dan membunuh Kiska berulang kali, dalam lingkaran waktu yang terus berputar.",
+            "genre": [
+                "Action",
+                "Adventure",
+                "Romance",
+                "Fantasy"
+            ],
+            "status": "Ongoing",
+            "rating": 4.2,
+            "views": 0,
+            "tampilChapter": true,
+            "chapters": [
+                {
+                    "nomor": 40.2,
+                    "judul": "BAB 40",
+                    "tanggal": "2026-12-07T19:18",
+                    "pages": [
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-00.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-01.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-02.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-03.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-04.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-05.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-06.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-07.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-08.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-09.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-10.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-11.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-12.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-13.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-14.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-15.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-16.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-17.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-18.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-19.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-20.jpg"
+                    ]
+                },
+                {
+                    "nomor": 40.1,
+                    "judul": "BAB 40",
+                    "tanggal": "2026-11-29T13:52",
+                    "pages": [
+                        "dungeon-yandere-40.1-00.jpg",
+                        "dungeon-yandere-40.1-01.jpg",
+                        "dungeon-yandere-40.1-02.jpg",
+                        "dungeon-yandere-40.1-03.jpg",
+                        "dungeon-yandere-40.1-04.jpg",
+                        "dungeon-yandere-40.1-05.jpg",
+                        "dungeon-yandere-40.1-06.jpg",
+                        "dungeon-yandere-40.1-07.jpg",
+                        "dungeon-yandere-40.1-08.jpg",
+                        "dungeon-yandere-40.1-09.jpg",
+                        "dungeon-yandere-40.1-10.jpg",
+                        "dungeon-yandere-40.1-11.jpg",
+                        "dungeon-yandere-40.1-12.jpg",
+                        "dungeon-yandere-40.1-13.jpg",
+                        "dungeon-yandere-40.1-14.jpg",
+                        "dungeon-yandere-40.1-15.jpg",
+                        "dungeon-yandere-40.1-16.jpg",
+                        "dungeon-yandere-40.1-17.jpg",
+                        "dungeon-yandere-40.1-18.jpg"
+                    ]
+                }
+            ]
+        },
+        {
             "id": "tougen-anki",
             "judul": "Tougen Anki",
             "cover": "tougenanki.jpg",
@@ -2731,6 +2803,22 @@
             "rating": 4.0,
             "views": 0,
             "chapters": [
+                {
+                    "nomor": 259,
+                    "judul": "",
+                    "tanggal": "2026-12-07T19:36",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/tougen-anki-chapter-259-260-indo-DtWlV",
+                    "pages": []
+                },
+                {
+                    "nomor": 260,
+                    "judul": "",
+                    "tanggal": "2026-12-07T19:36",
+                    "vip": true,
+                    "trakteer": "https://trakteer.id/krul_teppes/reward/tougen-anki-chapter-259-260-indo-DtWlV",
+                    "pages": []
+                },
                 {
                     "nomor": 258,
                     "judul": "",
@@ -3086,78 +3174,6 @@
                         "Tougenanki-247-21.jpg",
                         "Tougenanki-247-22.jpg",
                         "Tougenanki-247-23.jpg"
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "dungeon-yandere",
-            "judul": "DUNGEON NI HISOMU YANDERE",
-            "cover": "dungeon-yandere.jpg",
-            "sinopsis": "Kiska, anak yang diperlakukan buruk oleh penduduk desa, hanya bisa bertahan berkat Namia, teman masa kecilnya yang selalu ada untuknya. Namun pacar yandere-nya mengintai di dalam dungeon — dan membunuh Kiska berulang kali, dalam lingkaran waktu yang terus berputar.",
-            "genre": [
-                "Action",
-                "Adventure",
-                "Romance",
-                "Fantasy"
-            ],
-            "status": "Ongoing",
-            "rating": 4.2,
-            "views": 0,
-            "tampilChapter": true,
-            "chapters": [
-                {
-                    "nomor": 40.2,
-                    "judul": "BAB 40",
-                    "tanggal": "2026-12-07T19:18",
-                    "pages": [
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-00.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-01.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-02.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-03.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-04.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-05.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-06.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-07.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-08.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-09.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-10.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-11.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-12.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-13.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-14.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-15.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-16.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-17.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-18.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-19.jpg",
-                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dungeon-yandere-40.2-20.jpg"
-                    ]
-                },
-                {
-                    "nomor": 40.1,
-                    "judul": "BAB 40",
-                    "tanggal": "2026-11-29T13:52",
-                    "pages": [
-                        "dungeon-yandere-40.1-00.jpg",
-                        "dungeon-yandere-40.1-01.jpg",
-                        "dungeon-yandere-40.1-02.jpg",
-                        "dungeon-yandere-40.1-03.jpg",
-                        "dungeon-yandere-40.1-04.jpg",
-                        "dungeon-yandere-40.1-05.jpg",
-                        "dungeon-yandere-40.1-06.jpg",
-                        "dungeon-yandere-40.1-07.jpg",
-                        "dungeon-yandere-40.1-08.jpg",
-                        "dungeon-yandere-40.1-09.jpg",
-                        "dungeon-yandere-40.1-10.jpg",
-                        "dungeon-yandere-40.1-11.jpg",
-                        "dungeon-yandere-40.1-12.jpg",
-                        "dungeon-yandere-40.1-13.jpg",
-                        "dungeon-yandere-40.1-14.jpg",
-                        "dungeon-yandere-40.1-15.jpg",
-                        "dungeon-yandere-40.1-16.jpg",
-                        "dungeon-yandere-40.1-17.jpg",
-                        "dungeon-yandere-40.1-18.jpg"
                     ]
                 }
             ]
