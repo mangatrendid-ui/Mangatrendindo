@@ -222,47 +222,6 @@
             ]
         },
         {
-            "id": "dandadan",
-            "judul": "Dandadan",
-            "cover": "dandadan.jpeg",
-            "sinopsis": "Momo Ayase percaya hantu itu nyata, Okarun percaya alien itu nyata. Setelah saling menantang untuk membuktikan keyakinan masing-masing, keduanya malah mendapatkan kekuatan supranatural — dan hidup mereka berubah menjadi pertarungan melawan hantu dan alien.",
-            "genre": [
-                "Action",
-                "Comedy",
-                "Supernatural"
-            ],
-            "status": "Ongoing",
-            "rating": 4.7,
-            "views": 0,
-            "tampilChapter": true,
-            "chapters": [
-                {
-                    "nomor": 254,
-                    "tanggal": "2026-11-24T06:35",
-                    "pages": [
-                        "dandadan-254-01.jpg",
-                        "dandadan-254-02.jpg",
-                        "dandadan-254-03.jpg",
-                        "dandadan-254-04.jpg",
-                        "dandadan-254-05.jpg",
-                        "dandadan-254-06.jpg",
-                        "dandadan-254-07.jpg",
-                        "dandadan-254-08.jpg",
-                        "dandadan-254-09.jpg",
-                        "dandadan-254-10.jpg",
-                        "dandadan-254-11.jpg",
-                        "dandadan-254-12.jpg",
-                        "dandadan-254-13.jpg",
-                        "dandadan-254-14.jpg",
-                        "dandadan-254-15.jpg",
-                        "dandadan-254-16.jpg",
-                        "dandadan-254-17.jpg",
-                        "dandadan-254-18.jpg"
-                    ]
-                }
-            ]
-        },
-        {
             "id": "absolute-sword-sense",
             "judul": "Absolute Sword Sense",
             "cover": "absolute-sword-sense.jpg",
@@ -3174,6 +3133,72 @@
                         "Tougenanki-247-21.jpg",
                         "Tougenanki-247-22.jpg",
                         "Tougenanki-247-23.jpg"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "dandadan",
+            "judul": "Dandadan",
+            "cover": "dandadan.jpeg",
+            "sinopsis": "Momo Ayase percaya hantu itu nyata, Okarun percaya alien itu nyata. Setelah saling menantang untuk membuktikan keyakinan masing-masing, keduanya malah mendapatkan kekuatan supranatural — dan hidup mereka berubah menjadi pertarungan melawan hantu dan alien.",
+            "genre": [
+                "Action",
+                "Comedy",
+                "Supernatural"
+            ],
+            "status": "Ongoing",
+            "rating": 4.7,
+            "views": 0,
+            "tampilChapter": true,
+            "chapters": [
+                {
+                    "nomor": 255,
+                    "judul": "",
+                    "tanggal": "2026-12-08T07:05",
+                    "pages": [
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-01.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-02.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-03.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-04.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-05.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-06.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-07.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-08.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-09.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-10.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-11.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-12.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-13.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-14.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-15.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-16.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-17.jpg",
+                        "https://raw.githubusercontent.com/mangatrendid-ui/Mangatrendindo-PDF/main/dandadan-255-18.jpg"
+                    ]
+                },
+                {
+                    "nomor": 254,
+                    "tanggal": "2026-11-24T06:35",
+                    "pages": [
+                        "dandadan-254-01.jpg",
+                        "dandadan-254-02.jpg",
+                        "dandadan-254-03.jpg",
+                        "dandadan-254-04.jpg",
+                        "dandadan-254-05.jpg",
+                        "dandadan-254-06.jpg",
+                        "dandadan-254-07.jpg",
+                        "dandadan-254-08.jpg",
+                        "dandadan-254-09.jpg",
+                        "dandadan-254-10.jpg",
+                        "dandadan-254-11.jpg",
+                        "dandadan-254-12.jpg",
+                        "dandadan-254-13.jpg",
+                        "dandadan-254-14.jpg",
+                        "dandadan-254-15.jpg",
+                        "dandadan-254-16.jpg",
+                        "dandadan-254-17.jpg",
+                        "dandadan-254-18.jpg"
                     ]
                 }
             ]
