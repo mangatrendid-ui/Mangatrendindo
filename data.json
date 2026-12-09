@@ -263,56 +263,6 @@
             ]
         },
         {
-            "id": "wind-breaker",
-            "judul": "Wind Breaker",
-            "cover": "wind-breaker.jpg",
-            "sinopsis": "Sakura Haruka datang ke SMA Fuurin — sekolah dengan nilai tes terendah dan petarung terkuat — demi menjadi yang terkuat dan melindungi kota.",
-            "genre": [
-                "Action",
-                "Comedy",
-                "School"
-            ],
-            "status": "Ongoing",
-            "rating": 4.5,
-            "views": 0,
-            "tampilChapter": true,
-            "chapters": [
-                {
-                    "nomor": 237,
-                    "judul": "",
-                    "tanggal": "2026-11-25T08:39",
-                    "download": "https://sfl.gl/jeoumD",
-                    "pages": [
-                        "wind-breaker-237-00.jpg",
-                        "wind-breaker-237-01.jpg",
-                        "wind-breaker-237-02.jpg",
-                        "wind-breaker-237-03.jpg",
-                        "wind-breaker-237-04.jpg",
-                        "wind-breaker-237-05.jpg",
-                        "wind-breaker-237-06.jpg",
-                        "wind-breaker-237-07.jpg",
-                        "wind-breaker-237-08.jpg",
-                        "wind-breaker-237-09.jpg",
-                        "wind-breaker-237-10.jpg",
-                        "wind-breaker-237-11.jpg",
-                        "wind-breaker-237-12.jpg",
-                        "wind-breaker-237-13.jpg",
-                        "wind-breaker-237-14.jpg",
-                        "wind-breaker-237-15.jpg",
-                        "wind-breaker-237-16.jpg",
-                        "wind-breaker-237-17.jpg",
-                        "wind-breaker-237-18.jpg",
-                        "wind-breaker-237-19.jpg",
-                        "wind-breaker-237-20.jpg",
-                        "wind-breaker-237-21.jpg",
-                        "wind-breaker-237-22.jpg",
-                        "wind-breaker-237-23.jpg",
-                        "wind-breaker-237-24.jpg"
-                    ]
-                }
-            ]
-        },
-        {
             "id": "tensei-shitara-slime-datta-ken",
             "judul": "Tensei Shitara Slime Datta Ken",
             "cover": "tensei-shitara-slime-datta-ken.jpg",
@@ -806,60 +756,6 @@
                         "world-trigger-263-36.jpg",
                         "world-trigger-263-37.jpg",
                         "flyer-vip-world-trigger-ch263.jpg"
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "cool-na-megami-sama",
-            "judul": "Cool na Megami-sama",
-            "cover": "cool-na-megami-sama.jpg",
-            "sinopsis": "Suatu hari, Haruto Akihara, siswa SMA yang tinggal sendiri, tiba-tiba harus tinggal serumah dengan teman sekelasnya, Rei Mikoto — gadis tercantik di sekolah yang dijuluki 'Dewi Es' karena sikapnya yang dingin. Tapi di balik sikap dingin itu, Rei sebenarnya kesepian... dan semakin dimanja Haruto, semakin ia jadi manja dan bergantung padanya.",
-            "genre": [
-                "Romance",
-                "Comedy",
-                "Drama",
-                "Slice of Life"
-            ],
-            "status": "Ongoing",
-            "rating": 4.0,
-            "views": 0,
-            "tampilChapter": true,
-            "chapters": [
-                {
-                    "nomor": 38,
-                    "judul": "BAB 38: HAL YANG BENAR-BENAR KUINGINKAN",
-                    "tanggal": "2026-12-01T11:27",
-                    "pages": [
-                        "cool-na-megami-sama-38-00.jpg",
-                        "cool-na-megami-sama-38-01.jpg",
-                        "cool-na-megami-sama-38-02.jpg",
-                        "cool-na-megami-sama-38-03.jpg",
-                        "cool-na-megami-sama-38-04.jpg",
-                        "cool-na-megami-sama-38-05.jpg",
-                        "cool-na-megami-sama-38-06.jpg",
-                        "cool-na-megami-sama-38-07.jpg",
-                        "cool-na-megami-sama-38-08.jpg",
-                        "cool-na-megami-sama-38-09.jpg",
-                        "cool-na-megami-sama-38-10.jpg",
-                        "cool-na-megami-sama-38-11.jpg",
-                        "cool-na-megami-sama-38-12.jpg",
-                        "cool-na-megami-sama-38-13.jpg",
-                        "cool-na-megami-sama-38-14.jpg",
-                        "cool-na-megami-sama-38-15.jpg",
-                        "cool-na-megami-sama-38-16.jpg",
-                        "cool-na-megami-sama-38-17.jpg",
-                        "cool-na-megami-sama-38-18.jpg",
-                        "cool-na-megami-sama-38-19.jpg",
-                        "cool-na-megami-sama-38-20.jpg",
-                        "cool-na-megami-sama-38-21.jpg",
-                        "cool-na-megami-sama-38-22.jpg",
-                        "cool-na-megami-sama-38-23.jpg",
-                        "cool-na-megami-sama-38-24.jpg",
-                        "cool-na-megami-sama-38-25.jpg",
-                        "cool-na-megami-sama-38-26.jpg",
-                        "cool-na-megami-sama-38-27.jpg",
-                        "cool-na-megami-sama-38-28.jpg"
                     ]
                 }
             ]
@@ -3267,6 +3163,176 @@
                     "dari": 247,
                     "sampai": 255,
                     "download": "https://besargaji.com/fXrP"
+                }
+            ]
+        },
+        {
+            "id": "cool-na-megami-sama",
+            "judul": "Cool na Megami-sama",
+            "cover": "cool-na-megami-sama.jpg",
+            "sinopsis": "Suatu hari, Haruto Akihara, siswa SMA yang tinggal sendiri, tiba-tiba harus tinggal serumah dengan teman sekelasnya, Rei Mikoto — gadis tercantik di sekolah yang dijuluki 'Dewi Es' karena sikapnya yang dingin. Tapi di balik sikap dingin itu, Rei sebenarnya kesepian... dan semakin dimanja Haruto, semakin ia jadi manja dan bergantung padanya.",
+            "genre": [
+                "Romance",
+                "Comedy",
+                "Drama",
+                "Slice of Life"
+            ],
+            "status": "Completed",
+            "rating": 4.0,
+            "views": 0,
+            "tampilChapter": true,
+            "chapters": [
+                {
+                    "nomor": 39,
+                    "judul": "",
+                    "tanggal": "2026-12-09T14:45",
+                    "pages": [
+                        "cool-na-megami-sama-39-00.jpg",
+                        "cool-na-megami-sama-39-01.jpg",
+                        "cool-na-megami-sama-39-02.jpg",
+                        "cool-na-megami-sama-39-03.jpg",
+                        "cool-na-megami-sama-39-04.jpg",
+                        "cool-na-megami-sama-39-05.jpg",
+                        "cool-na-megami-sama-39-06.jpg",
+                        "cool-na-megami-sama-39-07.jpg",
+                        "cool-na-megami-sama-39-08.jpg",
+                        "cool-na-megami-sama-39-09.jpg",
+                        "cool-na-megami-sama-39-10.jpg",
+                        "cool-na-megami-sama-39-11.jpg",
+                        "cool-na-megami-sama-39-12.jpg",
+                        "cool-na-megami-sama-39-13.jpg",
+                        "cool-na-megami-sama-39-14.jpg",
+                        "cool-na-megami-sama-39-15.jpg",
+                        "cool-na-megami-sama-39-16.jpg",
+                        "cool-na-megami-sama-39-17.jpg",
+                        "cool-na-megami-sama-39-18.jpg",
+                        "cool-na-megami-sama-39-19.jpg",
+                        "cool-na-megami-sama-39-20.jpg",
+                        "cool-na-megami-sama-39-21.jpg",
+                        "cool-na-megami-sama-39-22.jpg",
+                        "cool-na-megami-sama-39-23.jpg",
+                        "cool-na-megami-sama-39-24.jpg",
+                        "cool-na-megami-sama-39-25.jpg",
+                        "cool-na-megami-sama-39-26.jpg",
+                        "cool-na-megami-sama-39-27.jpg",
+                        "cool-na-megami-sama-39-28.jpg",
+                        "cool-na-megami-sama-39-29.jpg",
+                        "cool-na-megami-sama-39-30.jpg"
+                    ]
+                },
+                {
+                    "nomor": 38,
+                    "judul": "BAB 38: HAL YANG BENAR-BENAR KUINGINKAN",
+                    "tanggal": "2026-12-01T11:27",
+                    "pages": [
+                        "cool-na-megami-sama-38-00.jpg",
+                        "cool-na-megami-sama-38-01.jpg",
+                        "cool-na-megami-sama-38-02.jpg",
+                        "cool-na-megami-sama-38-03.jpg",
+                        "cool-na-megami-sama-38-04.jpg",
+                        "cool-na-megami-sama-38-05.jpg",
+                        "cool-na-megami-sama-38-06.jpg",
+                        "cool-na-megami-sama-38-07.jpg",
+                        "cool-na-megami-sama-38-08.jpg",
+                        "cool-na-megami-sama-38-09.jpg",
+                        "cool-na-megami-sama-38-10.jpg",
+                        "cool-na-megami-sama-38-11.jpg",
+                        "cool-na-megami-sama-38-12.jpg",
+                        "cool-na-megami-sama-38-13.jpg",
+                        "cool-na-megami-sama-38-14.jpg",
+                        "cool-na-megami-sama-38-15.jpg",
+                        "cool-na-megami-sama-38-16.jpg",
+                        "cool-na-megami-sama-38-17.jpg",
+                        "cool-na-megami-sama-38-18.jpg",
+                        "cool-na-megami-sama-38-19.jpg",
+                        "cool-na-megami-sama-38-20.jpg",
+                        "cool-na-megami-sama-38-21.jpg",
+                        "cool-na-megami-sama-38-22.jpg",
+                        "cool-na-megami-sama-38-23.jpg",
+                        "cool-na-megami-sama-38-24.jpg",
+                        "cool-na-megami-sama-38-25.jpg",
+                        "cool-na-megami-sama-38-26.jpg",
+                        "cool-na-megami-sama-38-27.jpg",
+                        "cool-na-megami-sama-38-28.jpg"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "wind-breaker",
+            "judul": "Wind Breaker",
+            "cover": "wind-breaker.jpg",
+            "sinopsis": "Sakura Haruka datang ke SMA Fuurin — sekolah dengan nilai tes terendah dan petarung terkuat — demi menjadi yang terkuat dan melindungi kota.",
+            "genre": [
+                "Action",
+                "Comedy",
+                "School"
+            ],
+            "status": "Ongoing",
+            "rating": 4.5,
+            "views": 0,
+            "tampilChapter": true,
+            "chapters": [
+                {
+                    "nomor": 238,
+                    "judul": "",
+                    "tanggal": "2026-12-09T17:00",
+                    "pages": [
+                        "wind-breaker-238-00.webp",
+                        "wind-breaker-238-01.jpg",
+                        "wind-breaker-238-02.jpg",
+                        "wind-breaker-238-03.jpg",
+                        "wind-breaker-238-04.jpg",
+                        "wind-breaker-238-05.jpg",
+                        "wind-breaker-238-06.jpg",
+                        "wind-breaker-238-07.jpg",
+                        "wind-breaker-238-08.jpg",
+                        "wind-breaker-238-09.jpg",
+                        "wind-breaker-238-10.jpg",
+                        "wind-breaker-238-11.jpg",
+                        "wind-breaker-238-12.jpg",
+                        "wind-breaker-238-13.jpg",
+                        "wind-breaker-238-14.jpg",
+                        "wind-breaker-238-15.jpg",
+                        "wind-breaker-238-16.jpg",
+                        "wind-breaker-238-17.jpg",
+                        "wind-breaker-238-18.jpg",
+                        "wind-breaker-238-19.jpg",
+                        "wind-breaker-238-20.webp"
+                    ]
+                },
+                {
+                    "nomor": 237,
+                    "judul": "",
+                    "tanggal": "2026-11-25T08:39",
+                    "download": "https://sfl.gl/jeoumD",
+                    "pages": [
+                        "wind-breaker-237-00.jpg",
+                        "wind-breaker-237-01.jpg",
+                        "wind-breaker-237-02.jpg",
+                        "wind-breaker-237-03.jpg",
+                        "wind-breaker-237-04.jpg",
+                        "wind-breaker-237-05.jpg",
+                        "wind-breaker-237-06.jpg",
+                        "wind-breaker-237-07.jpg",
+                        "wind-breaker-237-08.jpg",
+                        "wind-breaker-237-09.jpg",
+                        "wind-breaker-237-10.jpg",
+                        "wind-breaker-237-11.jpg",
+                        "wind-breaker-237-12.jpg",
+                        "wind-breaker-237-13.jpg",
+                        "wind-breaker-237-14.jpg",
+                        "wind-breaker-237-15.jpg",
+                        "wind-breaker-237-16.jpg",
+                        "wind-breaker-237-17.jpg",
+                        "wind-breaker-237-18.jpg",
+                        "wind-breaker-237-19.jpg",
+                        "wind-breaker-237-20.jpg",
+                        "wind-breaker-237-21.jpg",
+                        "wind-breaker-237-22.jpg",
+                        "wind-breaker-237-23.jpg",
+                        "wind-breaker-237-24.jpg"
+                    ]
                 }
             ]
         }
