@@ -865,106 +865,6 @@
             ]
         },
         {
-            "id": "mokushiroku-no-yonkishi",
-            "judul": "Mokushiroku no Yonkishi",
-            "cover": "mokushirokunoyonkishi.jpeg",
-            "sinopsis": "Percival, anak yang hidup tenang di pegunungan, memulai perjalanan setelah bertemu ksatria misterius — dan ternyata dia adalah salah satu dari Empat Ksatria Kiamat.",
-            "genre": [
-                "Action",
-                "Adventure",
-                "Fantasy"
-            ],
-            "status": "Ongoing",
-            "rating": 3.6,
-            "views": 0,
-            "chapters": [
-                {
-                    "nomor": 263,
-                    "judul": "BAB 263: JANJI KEPADA SEORANG TEMAN",
-                    "tanggal": "2026-12-01T12:43",
-                    "download": "https://besargaji.com/2kaEGrE",
-                    "pages": [
-                        "mokushirokunoyonkishi-263-00.jpg",
-                        "mokushirokunoyonkishi-263-01.jpg",
-                        "mokushirokunoyonkishi-263-02.jpg",
-                        "mokushirokunoyonkishi-263-03.jpg",
-                        "mokushirokunoyonkishi-263-04.jpg",
-                        "mokushirokunoyonkishi-263-05.jpg",
-                        "mokushirokunoyonkishi-263-06.jpg",
-                        "mokushirokunoyonkishi-263-07.jpg",
-                        "mokushirokunoyonkishi-263-08.jpg",
-                        "mokushirokunoyonkishi-263-09.jpg",
-                        "mokushirokunoyonkishi-263-10.jpg",
-                        "mokushirokunoyonkishi-263-11.jpg",
-                        "mokushirokunoyonkishi-263-12.jpg",
-                        "mokushirokunoyonkishi-263-13.jpg",
-                        "mokushirokunoyonkishi-263-14.jpg",
-                        "mokushirokunoyonkishi-263-15.jpg",
-                        "mokushirokunoyonkishi-263-16.jpg",
-                        "mokushirokunoyonkishi-263-17.jpg",
-                        "mokushirokunoyonkishi-263-18.jpg",
-                        "mokushirokunoyonkishi-263-19.jpg",
-                        "mokushirokunoyonkishi-263-20.jpg",
-                        "mokushirokunoyonkishi-263-21.jpg",
-                        "mokushirokunoyonkishi-263-22.jpg",
-                        "mokushirokunoyonkishi-263-23.jpg",
-                        "mokushirokunoyonkishi-263-24.jpg",
-                        "mokushirokunoyonkishi-263-25.jpg",
-                        "mokushirokunoyonkishi-263-26.jpg",
-                        "mokushirokunoyonkishi-263-27.jpg",
-                        "mokushirokunoyonkishi-263-28.jpg",
-                        "mokushirokunoyonkishi-263-29.jpg",
-                        "mokushirokunoyonkishi-263-30.jpg",
-                        "mokushirokunoyonkishi-263-31.jpg",
-                        "mokushirokunoyonkishi-263-32.jpg",
-                        "mokushirokunoyonkishi-263-33.jpg",
-                        "mokushirokunoyonkishi-263-34.jpg",
-                        "mokushirokunoyonkishi-263-35.jpg",
-                        "mokushirokunoyonkishi-263-36.jpg"
-                    ]
-                },
-                {
-                    "nomor": 262,
-                    "judul": "",
-                    "tanggal": "2026-11-22T06:00",
-                    "download": "https://safefileku.com/download/TsfEC7hNm0fhOsBv",
-                    "pages": [
-                        "mokushirokunoyonkishi-262-00.jpg",
-                        "mokushirokunoyonkishi-262-01.jpg",
-                        "mokushirokunoyonkishi-262-02.jpg",
-                        "mokushirokunoyonkishi-262-03.jpg",
-                        "mokushirokunoyonkishi-262-04.jpg",
-                        "mokushirokunoyonkishi-262-05.jpg",
-                        "mokushirokunoyonkishi-262-06.jpg",
-                        "mokushirokunoyonkishi-262-07.jpg",
-                        "mokushirokunoyonkishi-262-08.jpg",
-                        "mokushirokunoyonkishi-262-09.jpg",
-                        "mokushirokunoyonkishi-262-10.jpg",
-                        "mokushirokunoyonkishi-262-11.jpg",
-                        "mokushirokunoyonkishi-262-12.jpg",
-                        "mokushirokunoyonkishi-262-13.jpg",
-                        "mokushirokunoyonkishi-262-14.jpg",
-                        "mokushirokunoyonkishi-262-15.jpg",
-                        "mokushirokunoyonkishi-262-16.jpg",
-                        "mokushirokunoyonkishi-262-17.jpg",
-                        "mokushirokunoyonkishi-262-18.jpg",
-                        "mokushirokunoyonkishi-262-19.jpg",
-                        "mokushirokunoyonkishi-262-20.jpg",
-                        "mokushirokunoyonkishi-262-21.jpg",
-                        "mokushirokunoyonkishi-262-22.jpg"
-                    ]
-                }
-            ],
-            "volumes": [
-                {
-                    "volume": 29,
-                    "dari": 247,
-                    "sampai": 255,
-                    "download": "https://besargaji.com/fXrP"
-                }
-            ]
-        },
-        {
             "id": "be-blues-ao-ni-nare",
             "judul": "Be Blues! ~Ao ni Nare",
             "cover": "beblues.jpg",
@@ -3236,6 +3136,137 @@
                         "bluelock-369-16.jpg",
                         "bluelock-369-17.jpg"
                     ]
+                }
+            ]
+        },
+        {
+            "id": "mokushiroku-no-yonkishi",
+            "judul": "Mokushiroku no Yonkishi",
+            "cover": "mokushirokunoyonkishi.jpeg",
+            "sinopsis": "Percival, anak yang hidup tenang di pegunungan, memulai perjalanan setelah bertemu ksatria misterius — dan ternyata dia adalah salah satu dari Empat Ksatria Kiamat.",
+            "genre": [
+                "Action",
+                "Adventure",
+                "Fantasy"
+            ],
+            "status": "Ongoing",
+            "rating": 3.6,
+            "views": 0,
+            "chapters": [
+                {
+                    "nomor": 264,
+                    "judul": "BAB 264: SEBELUM BADAI",
+                    "tanggal": "2026-12-09T11:43",
+                    "download": "https://besargaji.com/J51p0dLXlBUL",
+                    "pages": [
+                        "mokushirokunoyonkishi-264-00.jpg",
+                        "mokushirokunoyonkishi-264-01.jpg",
+                        "mokushirokunoyonkishi-264-02.jpg",
+                        "mokushirokunoyonkishi-264-03.jpg",
+                        "mokushirokunoyonkishi-264-04.jpg",
+                        "mokushirokunoyonkishi-264-05.jpg",
+                        "mokushirokunoyonkishi-264-06.jpg",
+                        "mokushirokunoyonkishi-264-07.jpg",
+                        "mokushirokunoyonkishi-264-08.jpg",
+                        "mokushirokunoyonkishi-264-09.jpg",
+                        "mokushirokunoyonkishi-264-10.jpg",
+                        "mokushirokunoyonkishi-264-11.jpg",
+                        "mokushirokunoyonkishi-264-12.jpg",
+                        "mokushirokunoyonkishi-264-13.jpg",
+                        "mokushirokunoyonkishi-264-14.jpg",
+                        "mokushirokunoyonkishi-264-15.jpg",
+                        "mokushirokunoyonkishi-264-16.jpg",
+                        "mokushirokunoyonkishi-264-17.jpg",
+                        "mokushirokunoyonkishi-264-18.jpg",
+                        "mokushirokunoyonkishi-264-19.jpg",
+                        "mokushirokunoyonkishi-264-20.jpg",
+                        "mokushirokunoyonkishi-264-21.jpg",
+                        "mokushirokunoyonkishi-264-22.jpg"
+                    ]
+                },
+                {
+                    "nomor": 263,
+                    "judul": "BAB 263: JANJI KEPADA SEORANG TEMAN",
+                    "tanggal": "2026-12-01T12:43",
+                    "download": "https://besargaji.com/2kaEGrE",
+                    "pages": [
+                        "mokushirokunoyonkishi-263-00.jpg",
+                        "mokushirokunoyonkishi-263-01.jpg",
+                        "mokushirokunoyonkishi-263-02.jpg",
+                        "mokushirokunoyonkishi-263-03.jpg",
+                        "mokushirokunoyonkishi-263-04.jpg",
+                        "mokushirokunoyonkishi-263-05.jpg",
+                        "mokushirokunoyonkishi-263-06.jpg",
+                        "mokushirokunoyonkishi-263-07.jpg",
+                        "mokushirokunoyonkishi-263-08.jpg",
+                        "mokushirokunoyonkishi-263-09.jpg",
+                        "mokushirokunoyonkishi-263-10.jpg",
+                        "mokushirokunoyonkishi-263-11.jpg",
+                        "mokushirokunoyonkishi-263-12.jpg",
+                        "mokushirokunoyonkishi-263-13.jpg",
+                        "mokushirokunoyonkishi-263-14.jpg",
+                        "mokushirokunoyonkishi-263-15.jpg",
+                        "mokushirokunoyonkishi-263-16.jpg",
+                        "mokushirokunoyonkishi-263-17.jpg",
+                        "mokushirokunoyonkishi-263-18.jpg",
+                        "mokushirokunoyonkishi-263-19.jpg",
+                        "mokushirokunoyonkishi-263-20.jpg",
+                        "mokushirokunoyonkishi-263-21.jpg",
+                        "mokushirokunoyonkishi-263-22.jpg",
+                        "mokushirokunoyonkishi-263-23.jpg",
+                        "mokushirokunoyonkishi-263-24.jpg",
+                        "mokushirokunoyonkishi-263-25.jpg",
+                        "mokushirokunoyonkishi-263-26.jpg",
+                        "mokushirokunoyonkishi-263-27.jpg",
+                        "mokushirokunoyonkishi-263-28.jpg",
+                        "mokushirokunoyonkishi-263-29.jpg",
+                        "mokushirokunoyonkishi-263-30.jpg",
+                        "mokushirokunoyonkishi-263-31.jpg",
+                        "mokushirokunoyonkishi-263-32.jpg",
+                        "mokushirokunoyonkishi-263-33.jpg",
+                        "mokushirokunoyonkishi-263-34.jpg",
+                        "mokushirokunoyonkishi-263-35.jpg",
+                        "mokushirokunoyonkishi-263-36.jpg"
+                    ]
+                },
+                {
+                    "nomor": 262,
+                    "judul": "",
+                    "tanggal": "2026-11-22T06:00",
+                    "download": "https://safefileku.com/download/TsfEC7hNm0fhOsBv",
+                    "pages": [
+                        "mokushirokunoyonkishi-262-00.jpg",
+                        "mokushirokunoyonkishi-262-01.jpg",
+                        "mokushirokunoyonkishi-262-02.jpg",
+                        "mokushirokunoyonkishi-262-03.jpg",
+                        "mokushirokunoyonkishi-262-04.jpg",
+                        "mokushirokunoyonkishi-262-05.jpg",
+                        "mokushirokunoyonkishi-262-06.jpg",
+                        "mokushirokunoyonkishi-262-07.jpg",
+                        "mokushirokunoyonkishi-262-08.jpg",
+                        "mokushirokunoyonkishi-262-09.jpg",
+                        "mokushirokunoyonkishi-262-10.jpg",
+                        "mokushirokunoyonkishi-262-11.jpg",
+                        "mokushirokunoyonkishi-262-12.jpg",
+                        "mokushirokunoyonkishi-262-13.jpg",
+                        "mokushirokunoyonkishi-262-14.jpg",
+                        "mokushirokunoyonkishi-262-15.jpg",
+                        "mokushirokunoyonkishi-262-16.jpg",
+                        "mokushirokunoyonkishi-262-17.jpg",
+                        "mokushirokunoyonkishi-262-18.jpg",
+                        "mokushirokunoyonkishi-262-19.jpg",
+                        "mokushirokunoyonkishi-262-20.jpg",
+                        "mokushirokunoyonkishi-262-21.jpg",
+                        "mokushirokunoyonkishi-262-22.jpg"
+                    ]
+                }
+            ],
+            "volumes": [
+                {
+                    "volume": 29,
+                    "dari": 247,
+                    "sampai": 255,
+                    "download": "https://besargaji.com/fXrP"
                 }
             ]
         }
