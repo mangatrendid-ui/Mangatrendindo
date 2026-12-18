@@ -4170,10 +4170,11 @@
             "status": "Completed",
             "rating": 4.6,
             "views": 0,
+            "tampilChapter": true,
             "chapters": [
                 {
                     "nomor": 161,
-                    "judul": "END",
+                    "judul": "END/TAMAT",
                     "tanggal": "2026-12-18T17:27",
                     "pages": [
                         "owari-no-seraph-161-00.jpg",
