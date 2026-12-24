@@ -4889,6 +4889,61 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "nues-exorcist",
+            "judul": "Nue's Exorcist",
+            "cover": "nues-exorcist-cover.jpg",
+            "sinopsis": "Gakuro Yajima bisa melihat roh sejak kecil, dan hidupnya berubah sejak bertemu Nue, roh kuat yang tinggal di rumahnya. Bersama Nue, Gakuro mulai membasmi roh-roh jahat yang mengancam manusia.",
+            "genre": [
+                "Action",
+                "Supernatural",
+                "School Life",
+                "Comedy"
+            ],
+            "status": "Ongoing",
+            "rating": 4.5,
+            "views": 0,
+            "chapters": [
+                {
+                    "nomor": 71,
+                    "judul": "",
+                    "tanggal": "2026-12-24T20:33",
+                    "pages": [
+                        "nues-exorcist-71-00.jpg",
+                        "nues-exorcist-71-01.jpg",
+                        "nues-exorcist-71-02.jpg",
+                        "nues-exorcist-71-03.jpg",
+                        "nues-exorcist-71-04.jpg",
+                        "nues-exorcist-71-05.jpg",
+                        "nues-exorcist-71-06.jpg",
+                        "nues-exorcist-71-07.jpg",
+                        "nues-exorcist-71-08.jpg",
+                        "nues-exorcist-71-09.jpg",
+                        "nues-exorcist-71-10.jpg",
+                        "nues-exorcist-71-11.jpg",
+                        "nues-exorcist-71-12.jpg",
+                        "nues-exorcist-71-13.jpg",
+                        "nues-exorcist-71-14.jpg",
+                        "nues-exorcist-71-15.jpg",
+                        "nues-exorcist-71-16.jpg",
+                        "nues-exorcist-71-17.jpg",
+                        "nues-exorcist-71-18.jpg",
+                        "nues-exorcist-71-19.jpg",
+                        "nues-exorcist-71-20.jpg",
+                        "nues-exorcist-71-21.jpg",
+                        "nues-exorcist-71-22.jpg",
+                        "nues-exorcist-71-23.jpg",
+                        "nues-exorcist-71-24.jpg",
+                        "nues-exorcist-71-25.jpg",
+                        "nues-exorcist-71-26.jpg",
+                        "nues-exorcist-71-27.jpg",
+                        "nues-exorcist-71-28.jpg",
+                        "nues-exorcist-71-29.jpg",
+                        "nues-exorcist-71-30.jpg"
+                    ]
+                }
+            ]
         }
     ],
     "site": {
