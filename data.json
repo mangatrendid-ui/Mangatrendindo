@@ -4254,6 +4254,7 @@
             "status": "Ongoing",
             "rating": 4.3,
             "views": 0,
+            "tampilChapter": true,
             "chapters": [
                 {
                     "nomor": 227,
@@ -4429,6 +4430,7 @@
             "status": "Ongoing",
             "rating": 4.0,
             "views": 0,
+            "tampilChapter": true,
             "chapters": [
                 {
                     "nomor": 265,
