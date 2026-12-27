@@ -4869,7 +4869,8 @@
                         "sentai-daishikkaku-130-20.jpg"
                     ]
                 }
-            ]
+            ],
+            "tampilChapter": true
         },
         {
             "id": "ao-ashi-brotherfoot",
@@ -5265,7 +5266,8 @@
                     "sampai": 5,
                     "download": "https://besargaji.com/GzYJN"
                 }
-            ]
+            ],
+            "tampilChapter": true
         }
     ],
     "site": {
