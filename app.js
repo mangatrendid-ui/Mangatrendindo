@@ -560,6 +560,7 @@
     if (!sudahTerbit(ch)) { halamanBelumTerbit(m, ch); return; }
     if (!vipAktif(ch)) { renderReader(mangaId, nomor); return; }
     var keTelegram = ch.trakteer && ch.trakteer.indexOf('t.me/') !== -1;
+    counterHit(mangaId, nomor);
     var bocoran = (ch.bocoran && ch.bocoran.length)
       ? '<div class="reader"><div class="reader-head"><h1>' + esc(m.judul) + ' — Chapter ' + ch.nomor + '</h1>' +
         '<p>Preview &mdash; lengkapnya di grup VIP</p></div>' +
