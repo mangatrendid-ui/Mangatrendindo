@@ -566,7 +566,7 @@
         '<h1>' + esc(m.judul) + ' — Chapter ' + ch.nomor + '</h1>' +
         '<p class="vip-lock-sub">&#128274; ' + fmtTanggal(ch.tanggal) + '</p>' +
         (keTelegram ? '<p>Chapter ini tersedia lebih awal khusus untuk anggota grup VIP Telegram. Langganan Rp15.000/bulan untuk semua judul, chat admin untuk daftar.</p>' : '<p>Chapter ini tersedia lebih awal khusus untuk pendukung di Trakteer. Dukung kreator untuk membaca chapter ini sekarang.</p>') +
-        (ch.trakteer ? '<a class="btn vip-btn" href="' + esc(ch.trakteer) + '" target="_blank" rel="noopener">Dukung di Trakteer &raquo;</a>' : '') +
+        (ch.trakteer ? '<a class="btn vip-btn" href="' + esc(ch.trakteer) + '" target="_blank" rel="noopener">' + (keTelegram ? 'Daftar via Telegram &raquo;' : 'Dukung di Trakteer &raquo;') + '</a>' : '') +
         '<a class="btn ghost" href="#/manga/' + esc(m.id) + '">Kembali ke Daftar Chapter</a>' +
       '</div>' +
       komentarHtml();
