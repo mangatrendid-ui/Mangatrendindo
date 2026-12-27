@@ -538,7 +538,7 @@
       var dash = key.lastIndexOf('-');
       counterGet(key.slice(0, dash), parseFloat(key.slice(dash + 1))).then(function (v) {
         selesai++;
-        if (v === null) { el.style.display = 'none'; }
+        if (v === null) { el.querySelector('.vc-num').textContent = '0'; }
         else {
           el.querySelector('.vc-num').textContent = v.toLocaleString('id-ID');
           total += v;
