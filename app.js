@@ -559,12 +559,13 @@
     if (!ch) { app.innerHTML = '<p class="empty">Chapter tidak ditemukan.</p>'; return; }
     if (!sudahTerbit(ch)) { halamanBelumTerbit(m, ch); return; }
     if (!vipAktif(ch)) { renderReader(mangaId, nomor); return; }
+    var keTelegram = ch.trakteer && ch.trakteer.indexOf('t.me/') !== -1;
     app.innerHTML =
       '<div class="vip-lock">' +
         '<div class="vip-lock-icon">&#128274;</div>' +
         '<h1>' + esc(m.judul) + ' — Chapter ' + ch.nomor + '</h1>' +
         '<p class="vip-lock-sub">&#128274; ' + fmtTanggal(ch.tanggal) + '</p>' +
-        '<p>Chapter ini tersedia lebih awal khusus untuk pendukung di Trakteer. Dukung kreator untuk membaca chapter ini sekarang.</p>' +
+        (keTelegram ? '<p>Chapter ini tersedia lebih awal khusus untuk anggota grup VIP Telegram. Langganan Rp15.000/bulan untuk semua judul, chat admin untuk daftar.</p>' : '<p>Chapter ini tersedia lebih awal khusus untuk pendukung di Trakteer. Dukung kreator untuk membaca chapter ini sekarang.</p>') +
         (ch.trakteer ? '<a class="btn vip-btn" href="' + esc(ch.trakteer) + '" target="_blank" rel="noopener">Dukung di Trakteer &raquo;</a>' : '') +
         '<a class="btn ghost" href="#/manga/' + esc(m.id) + '">Kembali ke Daftar Chapter</a>' +
       '</div>' +
