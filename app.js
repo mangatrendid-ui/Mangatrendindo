@@ -532,11 +532,14 @@
     /* Isi jumlah view per chapter + total dibaca (dari layanan counter). */
     var totalEl = document.getElementById('total-dibaca');
     var total = 0, selesai = 0;
-    var vcSpans = app.querySelectorAll('[data-vc]');
-    vcSpans.forEach(function (el) {
+    var vcSpans = Array.prototype.slice.call(app.querySelectorAll('[data-vc]'));
+    var antre = vcSpans.slice();
+    function ambilBerikut() {
+      var el = antre.shift();
+      if (!el) return;
       var key = el.getAttribute('data-vc');
       var dash = key.lastIndexOf('-');
-      counterGet(key.slice(0, dash), parseFloat(key.slice(dash + 1))).then(function (v) {
+      counterGet(key.slice(0, dash), key.slice(dash + 1)).then(function (v) {
         selesai++;
         if (v === null) { el.querySelector('.vc-num').textContent = '0'; }
         else {
@@ -546,8 +549,10 @@
         if (selesai === vcSpans.length && totalEl && total > 0) {
           totalEl.textContent = '· ' + total.toLocaleString('id-ID') + ' dibaca';
         }
+        ambilBerikut();
       });
-    });
+    }
+    ambilBerikut(); ambilBerikut(); ambilBerikut();
   }
 
   /* ---------- Halaman: Chapter VIP (terkunci, baca di Trakteer) ---------- */
