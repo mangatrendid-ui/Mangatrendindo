@@ -197,7 +197,7 @@
   }
   function counterGet(mangaId, nomor) {
     var c = new AbortController();
-    var t = setTimeout(function () { c.abort(); }, 3000);
+    var t = setTimeout(function () { c.abort(); }, 8000);
     return fetch(COUNTER_BASE + '/' + COUNTER_WS + '/' + encodeURIComponent(counterKey(mangaId, nomor)), { signal: c.signal, mode: 'cors' })
       .then(function (r) { clearTimeout(t); if (!r.ok) return null; return r.json(); })
       .then(function (j) { return (j && j.data && typeof j.data.up_count === 'number') ? j.data.up_count : null; })
