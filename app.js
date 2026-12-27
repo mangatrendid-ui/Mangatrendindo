@@ -538,7 +538,8 @@
       var el = antre.shift();
       if (!el) return;
       var key = el.getAttribute('data-vc');
-      var dash = key.lastIndexOf('-');
+      var volAt = key.indexOf('-volume-');
+      var dash = volAt !== -1 ? volAt : key.lastIndexOf('-');
       counterGet(key.slice(0, dash), key.slice(dash + 1)).then(function (v) {
         selesai++;
         if (v === null) { el.querySelector('.vc-num').textContent = '0'; }
