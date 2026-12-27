@@ -560,7 +560,14 @@
     if (!sudahTerbit(ch)) { halamanBelumTerbit(m, ch); return; }
     if (!vipAktif(ch)) { renderReader(mangaId, nomor); return; }
     var keTelegram = ch.trakteer && ch.trakteer.indexOf('t.me/') !== -1;
-    app.innerHTML =
+    var bocoran = (ch.bocoran && ch.bocoran.length)
+      ? '<div class="reader"><div class="reader-head"><h1>' + esc(m.judul) + ' — Chapter ' + ch.nomor + '</h1>' +
+        '<p>Bocoran halaman awal &middot; sisanya khusus VIP</p></div>' +
+        '<div class="reader-pages">' + ch.bocoran.map(function (pg, i) {
+          return '<img src="' + esc(pg) + '" alt="Bocoran halaman ' + (i + 1) + '" loading="lazy">';
+        }).join('') + '</div></div>'
+      : '';
+    app.innerHTML = bocoran +
       '<div class="vip-lock">' +
         '<div class="vip-lock-icon">&#128274;</div>' +
         '<h1>' + esc(m.judul) + ' — Chapter ' + ch.nomor + '</h1>' +
